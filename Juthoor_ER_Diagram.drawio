@@ -1,126 +1,75 @@
-<mxfile host="app.diagrams.net" modified="2026-11-29T17:17:00.000Z" agent="Gemini" version="24.7.17" type="device">
-  <diagram id="juthoor_er_v2" name="Preliminary ER Diagram">
-    <mxGraphModel dx="1420" dy="820" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="950" background="#0f1417" math="0" shadow="0">
+<mxfile host="app.diagrams.net" modified="2026-11-29T17:22:00.000Z" agent="Gemini" version="24.7.17" type="device">
+  <diagram id="juthoor_er_v3" name="Preliminary ER Diagram">
+    <mxGraphModel dx="1420" dy="820" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="950" background="#eef1f4" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
 
         <!-- Title Banner -->
-        <mxCell id="title_box" value="&lt;div style=&quot;font-size:20px;font-weight:bold;color:#ffffff;&quot;&gt;Juthoor BI Platform — Preliminary ER Diagram&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#b8c4cc;margin-top:3px;&quot;&gt;Reference Tables (Airtable — Teal) &amp;amp; Raw Operational Records (KNIME — Blue) · 1:N Cardinalities&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1c2124;strokeColor=#394248;strokeWidth=1.5;align=center;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="330" y="20" width="940" height="58" as="geometry" />
+        <mxCell id="title_box" value="&lt;div style=&quot;font-size:20px;font-weight:bold;color:#111827;&quot;&gt;Juthoor Platform — Preliminary ER Diagram&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#4b5563;margin-top:3px;&quot;&gt;Reference Tables (Airtable — Teal) &amp;amp; Raw Operational Records (KNIME — Blue) · 1:N Cardinalities&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dfe4ea;strokeColor=#9ca3af;strokeWidth=1.5;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="330" y="18" width="940" height="58" as="geometry" />
         </mxCell>
 
         <!-- Row 1: ARTISANS, PRODUCTS, SALES_CHANNELS -->
-        <mxCell id="ent_artisans" value="&lt;div style=&quot;background:#2ea87e;color:#ffffff;font-weight:bold;font-size:13px;padding:6px 10px;border-radius:6px;text-align:left;&quot;&gt;ARTISANS &lt;span style=&quot;font-weight:normal;font-size:11px;&quot;&gt;Airtable (25 rows)&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;color:#9aa5ad;font-style:italic;font-size:11px;padding:4px 10px;text-align:left;&quot;&gt;Grain: 1 row = 1 artisan&lt;/div&gt;&lt;div style=&quot;color:#e6edf3;font-size:12px;line-height:1.45;padding:4px 12px;text-align:left;&quot;&gt;&lt;span style=&quot;color:#34d399;font-weight:bold;&quot;&gt;PK Artisan_ID&lt;/span&gt;&lt;br/&gt;Artisan_Code&lt;br/&gt;Specialty&lt;br/&gt;Village_or_City&lt;br/&gt;Experience_Years&lt;br/&gt;Artisan_Category&lt;br/&gt;Status&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#14181b;strokeColor=#4b5563;strokeWidth=2;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="ent_artisans" value="&lt;div style=&quot;background:#1e9b73;color:#ffffff;font-weight:bold;font-size:13px;padding:6px 10px;border-radius:6px;text-align:left;&quot;&gt;ARTISANS &lt;span style=&quot;font-weight:normal;font-size:11px;&quot;&gt;Airtable (25 rows)&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;color:#4b5563;font-style:italic;font-size:11px;padding:4px 10px;text-align:left;&quot;&gt;Grain: 1 row = 1 artisan&lt;/div&gt;&lt;div style=&quot;color:#111827;font-size:12px;line-height:1.45;padding:4px 12px;text-align:left;&quot;&gt;&lt;span style=&quot;color:#047857;font-weight:bold;&quot;&gt;PK Artisan_ID&lt;/span&gt;&lt;br/&gt;Artisan_Code&lt;br/&gt;Specialty&lt;br/&gt;Village_or_City&lt;br/&gt;Experience_Years&lt;br/&gt;Artisan_Category&lt;br/&gt;Status&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#e2e6eb;strokeColor=#9ca3af;strokeWidth=2;align=left;verticalAlign=top;" vertex="1" parent="1">
           <mxGeometry x="70" y="115" width="380" height="235" as="geometry" />
         </mxCell>
 
-        <mxCell id="ent_products" value="&lt;div style=&quot;background:#2ea87e;color:#ffffff;font-weight:bold;font-size:13px;padding:6px 10px;border-radius:6px;text-align:left;&quot;&gt;PRODUCTS &lt;span style=&quot;font-weight:normal;font-size:11px;&quot;&gt;Airtable (65 rows)&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;color:#9aa5ad;font-style:italic;font-size:11px;padding:4px 10px;text-align:left;&quot;&gt;Grain: 1 row = 1 handcrafted product&lt;/div&gt;&lt;div style=&quot;color:#e6edf3;font-size:12px;line-height:1.45;padding:4px 12px;text-align:left;&quot;&gt;&lt;span style=&quot;color:#34d399;font-weight:bold;&quot;&gt;PK Product_ID&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;color:#f59e0b;font-weight:bold;&quot;&gt;FK Artisan_ID&lt;/span&gt; &lt;span style=&quot;color:#9aa5ad;font-size:11px;&quot;&gt;(-&amp;gt; ARTISANS)&lt;/span&gt;&lt;br/&gt;Product_Name, Product_Category&lt;br/&gt;Product_Description&lt;br/&gt;Production_Cost, Selling_Price&lt;br/&gt;Stock_Quantity, Product_Status&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#14181b;strokeColor=#4b5563;strokeWidth=2;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="ent_products" value="&lt;div style=&quot;background:#1e9b73;color:#ffffff;font-weight:bold;font-size:13px;padding:6px 10px;border-radius:6px;text-align:left;&quot;&gt;PRODUCTS &lt;span style=&quot;font-weight:normal;font-size:11px;&quot;&gt;Airtable (65 rows)&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;color:#4b5563;font-style:italic;font-size:11px;padding:4px 10px;text-align:left;&quot;&gt;Grain: 1 row = 1 handcrafted product&lt;/div&gt;&lt;div style=&quot;color:#111827;font-size:12px;line-height:1.45;padding:4px 12px;text-align:left;&quot;&gt;&lt;span style=&quot;color:#047857;font-weight:bold;&quot;&gt;PK Product_ID&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;color:#b45309;font-weight:bold;&quot;&gt;FK Artisan_ID&lt;/span&gt; &lt;span style=&quot;color:#4b5563;font-size:11px;&quot;&gt;(-&amp;gt; ARTISANS)&lt;/span&gt;&lt;br/&gt;Product_Name, Product_Category&lt;br/&gt;Product_Description&lt;br/&gt;Production_Cost, Selling_Price&lt;br/&gt;Stock_Quantity, Product_Status&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#e2e6eb;strokeColor=#9ca3af;strokeWidth=2;align=left;verticalAlign=top;" vertex="1" parent="1">
           <mxGeometry x="610" y="115" width="380" height="235" as="geometry" />
         </mxCell>
 
-        <mxCell id="ent_channels" value="&lt;div style=&quot;background:#2ea87e;color:#ffffff;font-weight:bold;font-size:13px;padding:6px 10px;border-radius:6px;text-align:left;&quot;&gt;SALES_CHANNELS &lt;span style=&quot;font-weight:normal;font-size:11px;&quot;&gt;Airtable (6 rows)&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;color:#9aa5ad;font-style:italic;font-size:11px;padding:4px 10px;text-align:left;&quot;&gt;Grain: 1 row = 1 sales channel&lt;/div&gt;&lt;div style=&quot;color:#e6edf3;font-size:12px;line-height:1.45;padding:4px 12px;text-align:left;&quot;&gt;&lt;span style=&quot;color:#34d399;font-weight:bold;&quot;&gt;PK Channel_ID&lt;/span&gt;&lt;br/&gt;Channel_Name&lt;br/&gt;Channel_Type&lt;br/&gt;Channel_Description&lt;br/&gt;Commission_Rate&lt;br/&gt;Status&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#14181b;strokeColor=#4b5563;strokeWidth=2;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="ent_channels" value="&lt;div style=&quot;background:#1e9b73;color:#ffffff;font-weight:bold;font-size:13px;padding:6px 10px;border-radius:6px;text-align:left;&quot;&gt;SALES_CHANNELS &lt;span style=&quot;font-weight:normal;font-size:11px;&quot;&gt;Airtable (6 rows)&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;color:#4b5563;font-style:italic;font-size:11px;padding:4px 10px;text-align:left;&quot;&gt;Grain: 1 row = 1 sales channel&lt;/div&gt;&lt;div style=&quot;color:#111827;font-size:12px;line-height:1.45;padding:4px 12px;text-align:left;&quot;&gt;&lt;span style=&quot;color:#047857;font-weight:bold;&quot;&gt;PK Channel_ID&lt;/span&gt;&lt;br/&gt;Channel_Name&lt;br/&gt;Channel_Type&lt;br/&gt;Channel_Description&lt;br/&gt;Commission_Rate&lt;br/&gt;Status&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#e2e6eb;strokeColor=#9ca3af;strokeWidth=2;align=left;verticalAlign=top;" vertex="1" parent="1">
           <mxGeometry x="1150" y="115" width="380" height="235" as="geometry" />
         </mxCell>
 
-        <!-- Row 2: PRODUCT_CHANNEL_AVAILABILITY, SALES_TRANSACTIONS, MARKETING_EXPENDITURE, PRODUCT_QUALITY_RETURNS -->
-        <mxCell id="ent_avail" value="&lt;div style=&quot;background:#2ea87e;color:#ffffff;font-weight:bold;font-size:12.5px;padding:6px 8px;border-radius:6px;text-align:left;&quot;&gt;PRODUCT_CHANNEL_AVAIL. &lt;span style=&quot;font-weight:normal;font-size:10.5px;&quot;&gt;Airtable (261)&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;color:#9aa5ad;font-style:italic;font-size:10.5px;padding:3px 8px;text-align:left;&quot;&gt;Grain: 1 row = 1 product listing on channel&lt;/div&gt;&lt;div style=&quot;color:#e6edf3;font-size:11.5px;line-height:1.4;padding:3px 10px;text-align:left;&quot;&gt;&lt;span style=&quot;color:#34d399;font-weight:bold;&quot;&gt;PK Availability_ID&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;color:#f59e0b;font-weight:bold;&quot;&gt;FK Product_ID&lt;/span&gt; &lt;span style=&quot;color:#9aa5ad;font-size:10px;&quot;&gt;(-&amp;gt; PRODUCTS)&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;color:#f59e0b;font-weight:bold;&quot;&gt;FK Channel_ID&lt;/span&gt; &lt;span style=&quot;color:#9aa5ad;font-size:10px;&quot;&gt;(-&amp;gt; CHANNELS)&lt;/span&gt;&lt;br/&gt;Channel_Selling_Price&lt;br/&gt;Is_Featured, Listing_Status&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#14181b;strokeColor=#4b5563;strokeWidth=2;align=left;verticalAlign=top;" vertex="1" parent="1">
-          <mxGeometry x="40" y="555" width="350" height="230" as="geometry" />
+        <!-- Row 2: 4 Entities -->
+        <mxCell id="ent_avail" value="&lt;div style=&quot;background:#1e9b73;color:#ffffff;font-weight:bold;font-size:12.5px;padding:6px 8px;border-radius:6px;text-align:left;&quot;&gt;PRODUCT_CHANNEL_AVAIL. &lt;span style=&quot;font-weight:normal;font-size:10.5px;&quot;&gt;Airtable (261)&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;color:#4b5563;font-style:italic;font-size:10.5px;padding:3px 8px;text-align:left;&quot;&gt;Grain: 1 row = 1 product listing on channel&lt;/div&gt;&lt;div style=&quot;color:#111827;font-size:11.5px;line-height:1.4;padding:3px 10px;text-align:left;&quot;&gt;&lt;span style=&quot;color:#047857;font-weight:bold;&quot;&gt;PK Availability_ID&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;color:#b45309;font-weight:bold;&quot;&gt;FK Product_ID&lt;/span&gt; &lt;span style=&quot;color:#4b5563;font-size:10px;&quot;&gt;(-&amp;gt; PRODUCTS)&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;color:#b45309;font-weight:bold;&quot;&gt;FK Channel_ID&lt;/span&gt; &lt;span style=&quot;color:#4b5563;font-size:10px;&quot;&gt;(-&amp;gt; CHANNELS)&lt;/span&gt;&lt;br/&gt;Channel_Selling_Price&lt;br/&gt;Is_Featured, Listing_Status&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#e2e6eb;strokeColor=#9ca3af;strokeWidth=2;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="35" y="555" width="350" height="230" as="geometry" />
         </mxCell>
 
-        <mxCell id="ent_sales" value="&lt;div style=&quot;background:#4a6fa5;color:#ffffff;font-weight:bold;font-size:12.5px;padding:6px 8px;border-radius:6px;text-align:left;&quot;&gt;SALES_TRANSACTIONS &lt;span style=&quot;font-weight:normal;font-size:10.5px;&quot;&gt;KNIME CSV (652)&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;color:#9aa5ad;font-style:italic;font-size:10.5px;padding:3px 8px;text-align:left;&quot;&gt;Grain: 1 row = 1 order line-item&lt;/div&gt;&lt;div style=&quot;color:#e6edf3;font-size:11.5px;line-height:1.4;padding:3px 10px;text-align:left;&quot;&gt;&lt;span style=&quot;color:#60a5fa;font-weight:bold;&quot;&gt;PK Order_ID&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;color:#f59e0b;font-weight:bold;&quot;&gt;FK Product_ID&lt;/span&gt; &lt;span style=&quot;color:#9aa5ad;font-size:10px;&quot;&gt;(-&amp;gt; PRODUCTS)&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;color:#f59e0b;font-weight:bold;&quot;&gt;FK Channel_ID&lt;/span&gt; &lt;span style=&quot;color:#9aa5ad;font-size:10px;&quot;&gt;(-&amp;gt; CHANNELS)&lt;/span&gt;&lt;br/&gt;Order_Date, Customer_ID, Category_Raw&lt;br/&gt;Quantity, Unit_Price, Discount_Rate&lt;br/&gt;Customer_Region, Payment, Order_Status&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#14181b;strokeColor=#4b5563;strokeWidth=2;align=left;verticalAlign=top;" vertex="1" parent="1">
-          <mxGeometry x="420" y="555" width="350" height="230" as="geometry" />
+        <mxCell id="ent_sales" value="&lt;div style=&quot;background:#3b6998;color:#ffffff;font-weight:bold;font-size:12.5px;padding:6px 8px;border-radius:6px;text-align:left;&quot;&gt;SALES_TRANSACTIONS &lt;span style=&quot;font-weight:normal;font-size:10.5px;&quot;&gt;KNIME CSV (652)&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;color:#4b5563;font-style:italic;font-size:10.5px;padding:3px 8px;text-align:left;&quot;&gt;Grain: 1 row = 1 order line-item&lt;/div&gt;&lt;div style=&quot;color:#111827;font-size:11.5px;line-height:1.4;padding:3px 10px;text-align:left;&quot;&gt;&lt;span style=&quot;color:#1d4ed8;font-weight:bold;&quot;&gt;PK Order_ID&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;color:#b45309;font-weight:bold;&quot;&gt;FK Product_ID&lt;/span&gt; &lt;span style=&quot;color:#4b5563;font-size:10px;&quot;&gt;(-&amp;gt; PRODUCTS)&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;color:#b45309;font-weight:bold;&quot;&gt;FK Channel_ID&lt;/span&gt; &lt;span style=&quot;color:#4b5563;font-size:10px;&quot;&gt;(-&amp;gt; CHANNELS)&lt;/span&gt;&lt;br/&gt;Order_Date, Customer_ID, Category_Raw&lt;br/&gt;Quantity, Unit_Price, Discount_Rate&lt;br/&gt;Customer_Region, Payment, Order_Status&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#e2e6eb;strokeColor=#9ca3af;strokeWidth=2;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="415" y="555" width="350" height="230" as="geometry" />
         </mxCell>
 
-        <mxCell id="ent_mkt" value="&lt;div style=&quot;background:#4a6fa5;color:#ffffff;font-weight:bold;font-size:12.5px;padding:6px 8px;border-radius:6px;text-align:left;&quot;&gt;MARKETING_EXPENDITURE &lt;span style=&quot;font-weight:normal;font-size:10.5px;&quot;&gt;KNIME XLSX (184)&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;color:#9aa5ad;font-style:italic;font-size:10.5px;padding:3px 8px;text-align:left;&quot;&gt;Grain: 1 row = 1 monthly campaign&lt;/div&gt;&lt;div style=&quot;color:#e6edf3;font-size:11.5px;line-height:1.4;padding:3px 10px;text-align:left;&quot;&gt;&lt;span style=&quot;color:#60a5fa;font-weight:bold;&quot;&gt;PK Campaign_ID&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;color:#f59e0b;font-weight:bold;&quot;&gt;FK Channel_ID&lt;/span&gt; &lt;span style=&quot;color:#9aa5ad;font-size:10px;&quot;&gt;(-&amp;gt; CHANNELS)&lt;/span&gt;&lt;br/&gt;Campaign_Month, Target_Category&lt;br/&gt;Campaign_Type, Ad_Spend_USD&lt;br/&gt;Impressions, Clicks&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#14181b;strokeColor=#4b5563;strokeWidth=2;align=left;verticalAlign=top;" vertex="1" parent="1">
-          <mxGeometry x="800" y="555" width="350" height="230" as="geometry" />
+        <mxCell id="ent_mkt" value="&lt;div style=&quot;background:#3b6998;color:#ffffff;font-weight:bold;font-size:12.5px;padding:6px 8px;border-radius:6px;text-align:left;&quot;&gt;MARKETING_EXPENDITURE &lt;span style=&quot;font-weight:normal;font-size:10.5px;&quot;&gt;KNIME XLSX (184)&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;color:#4b5563;font-style:italic;font-size:10.5px;padding:3px 8px;text-align:left;&quot;&gt;Grain: 1 row = 1 monthly campaign&lt;/div&gt;&lt;div style=&quot;color:#111827;font-size:11.5px;line-height:1.4;padding:3px 10px;text-align:left;&quot;&gt;&lt;span style=&quot;color:#1d4ed8;font-weight:bold;&quot;&gt;PK Campaign_ID&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;color:#b45309;font-weight:bold;&quot;&gt;FK Channel_ID&lt;/span&gt; &lt;span style=&quot;color:#4b5563;font-size:10px;&quot;&gt;(-&amp;gt; CHANNELS)&lt;/span&gt;&lt;br/&gt;Campaign_Month, Target_Category&lt;br/&gt;Campaign_Type, Ad_Spend_USD&lt;br/&gt;Impressions, Clicks&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#e2e6eb;strokeColor=#9ca3af;strokeWidth=2;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="795" y="555" width="350" height="230" as="geometry" />
         </mxCell>
 
-        <mxCell id="ent_pqr" value="&lt;div style=&quot;background:#3b82f6;color:#ffffff;font-weight:bold;font-size:12.5px;padding:6px 8px;border-radius:6px;text-align:left;&quot;&gt;PRODUCT_QUALITY_RETURNS &lt;span style=&quot;font-weight:normal;font-size:10.5px;&quot;&gt;KNIME CSV (126)&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;color:#9aa5ad;font-style:italic;font-size:10.5px;padding:3px 8px;text-align:left;&quot;&gt;Grain: 1 row = 1 inspection/return audit&lt;/div&gt;&lt;div style=&quot;color:#e6edf3;font-size:11.5px;line-height:1.4;padding:3px 10px;text-align:left;&quot;&gt;&lt;span style=&quot;color:#60a5fa;font-weight:bold;&quot;&gt;PK Audit_ID&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;color:#f59e0b;font-weight:bold;&quot;&gt;FK Product_ID&lt;/span&gt; &lt;span style=&quot;color:#9aa5ad;font-size:10px;&quot;&gt;(-&amp;gt; PRODUCTS)&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;color:#f59e0b;font-weight:bold;&quot;&gt;FK Artisan_ID&lt;/span&gt; &lt;span style=&quot;color:#9aa5ad;font-size:10px;&quot;&gt;(-&amp;gt; ARTISANS)&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;color:#f59e0b;font-weight:bold;&quot;&gt;FK Order_ID&lt;/span&gt; &lt;span style=&quot;color:#9aa5ad;font-size:10px;&quot;&gt;(-&amp;gt; SALES_TX)&lt;/span&gt;&lt;br/&gt;Issue_Type, Inspection_Date&lt;br/&gt;Affected_Units, Resolution_Status&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#14181b;strokeColor=#4b5563;strokeWidth=2;align=left;verticalAlign=top;" vertex="1" parent="1">
-          <mxGeometry x="1180" y="555" width="370" height="230" as="geometry" />
+        <mxCell id="ent_pqr" value="&lt;div style=&quot;background:#2563eb;color:#ffffff;font-weight:bold;font-size:12.5px;padding:6px 8px;border-radius:6px;text-align:left;&quot;&gt;PRODUCT_QUALITY_RETURNS &lt;span style=&quot;font-weight:normal;font-size:10.5px;&quot;&gt;KNIME CSV (126)&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;color:#4b5563;font-style:italic;font-size:10.5px;padding:3px 8px;text-align:left;&quot;&gt;Grain: 1 row = 1 inspection/return audit&lt;/div&gt;&lt;div style=&quot;color:#111827;font-size:11.5px;line-height:1.4;padding:3px 10px;text-align:left;&quot;&gt;&lt;span style=&quot;color:#1d4ed8;font-weight:bold;&quot;&gt;PK Audit_ID&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;color:#b45309;font-weight:bold;&quot;&gt;FK Product_ID&lt;/span&gt; &lt;span style=&quot;color:#4b5563;font-size:10px;&quot;&gt;(-&amp;gt; PRODUCTS)&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;color:#b45309;font-weight:bold;&quot;&gt;FK Artisan_ID&lt;/span&gt; &lt;span style=&quot;color:#4b5563;font-size:10px;&quot;&gt;(-&amp;gt; ARTISANS)&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;color:#b45309;font-weight:bold;&quot;&gt;FK Order_ID&lt;/span&gt; &lt;span style=&quot;color:#4b5563;font-size:10px;&quot;&gt;(-&amp;gt; SALES_TX)&lt;/span&gt;&lt;br/&gt;Issue_Type, Inspection_Date&lt;br/&gt;Affected_Units, Resolution_Status&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#e2e6eb;strokeColor=#9ca3af;strokeWidth=2;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="1175" y="555" width="385" height="230" as="geometry" />
         </mxCell>
 
-        <!-- Relationships (1:N orthogonal connectors) -->
-        <mxCell id="rel_art_prod" value="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2ea87e;strokeWidth=2;fontColor=#34d399;fontStyle=1;fontSize=12;labelBackgroundColor=#0f1417;" edge="1" source="ent_artisans" target="ent_products" parent="1">
+        <!-- Relationships -->
+        <mxCell id="rel_art_prod" value="1 : N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1e9b73;strokeWidth=2;fontColor=#047857;fontStyle=1;fontSize=11;labelBackgroundColor=#eef1f4;" edge="1" source="ent_artisans" target="ent_products" parent="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="rel_art_prod_n" value="N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2ea87e;strokeWidth=2;fontColor=#34d399;fontStyle=1;fontSize=12;labelBackgroundColor=#0f1417;" edge="1" source="ent_products" target="ent_artisans" parent="1">
-          <mxGeometry x="-0.85" relative="1" as="geometry" />
-        </mxCell>
 
-        <mxCell id="rel_art_pqr" value="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3b82f6;strokeWidth=1.8;fontColor=#60a5fa;fontStyle=1;fontSize=12;labelBackgroundColor=#0f1417;" edge="1" source="ent_artisans" target="ent_pqr" parent="1">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="rel_art_pqr" value="1 : N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2563eb;strokeWidth=1.8;fontColor=#1d4ed8;fontStyle=1;fontSize=11;labelBackgroundColor=#eef1f4;" edge="1" source="ent_artisans" target="ent_pqr" parent="1">
+          <mxGeometry x="-0.75" relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="160" y="385" />
-              <mxPoint x="1365" y="385" />
+              <mxPoint x="1445" y="385" />
             </Array>
           </mxGeometry>
         </mxCell>
 
-        <mxCell id="rel_prod_avail" value="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2ea87e;strokeWidth=2;fontColor=#34d399;fontStyle=1;fontSize=12;labelBackgroundColor=#0f1417;" edge="1" source="ent_products" target="ent_avail" parent="1">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="rel_prod_avail" value="1 : N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1e9b73;strokeWidth=2;fontColor=#047857;fontStyle=1;fontSize=11;labelBackgroundColor=#eef1f4;" edge="1" source="ent_products" target="ent_avail" parent="1">
+          <mxGeometry x="-0.7" relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="700" y="425" />
-              <mxPoint x="215" y="425" />
+              <mxPoint x="690" y="425" />
+              <mxPoint x="210" y="425" />
             </Array>
           </mxGeometry>
         </mxCell>
 
-        <mxCell id="rel_prod_sales" value="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#4a6fa5;strokeWidth=2;fontColor=#60a5fa;fontStyle=1;fontSize=12;labelBackgroundColor=#0f1417;" edge="1" source="ent_products" target="ent_sales" parent="1">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="rel_prod_sales" value="1 : N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3b6998;strokeWidth=2;fontColor=#1d4ed8;fontStyle=1;fontSize=11;labelBackgroundColor=#eef1f4;" edge="1" source="ent_products" target="ent_sales" parent="1">
+          <mxGeometry x="-0.7" relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="750" y="455" />
-              <mxPoint x="595" y="455" />
+              <mxPoint x="590" y="455" />
             </Array>
           </mxGeometry>
         </mxCell>
 
-        <mxCell id="rel_prod_pqr" value="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3b82f6;strokeWidth=1.8;fontColor=#60a5fa;fontStyle=1;fontSize=12;labelBackgroundColor=#0f1417;" edge="1" source="ent_products" target="ent_pqr" parent="1">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="820" y="485" />
-              <mxPoint x="1290" y="485" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-
-        <mxCell id="rel_chan_avail" value="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2ea87e;strokeWidth=1.8;fontColor=#34d399;fontStyle=1;fontSize=12;labelBackgroundColor=#0f1417;" edge="1" source="ent_channels" target="ent_avail" parent="1">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="1230" y="515" />
-              <mxPoint x="290" y="515" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-
-        <mxCell id="rel_chan_sales" value="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#4a6fa5;strokeWidth=1.8;fontColor=#60a5fa;fontStyle=1;fontSize=12;labelBackgroundColor=#0f1417;" edge="1" source="ent_channels" target="ent_sales" parent="1">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="1290" y="530" />
-              <mxPoint x="665" y="530" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-
-        <mxCell id="rel_chan_mkt" value="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#4a6fa5;strokeWidth=2;fontColor=#60a5fa;fontStyle=1;fontSize=12;labelBackgroundColor=#0f1417;" edge="1" source="ent_channels" target="ent_mkt" parent="1">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="1350" y="542" />
-              <mxPoint x="975" y="542" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-
-        <mxCell id="rel_sales_pqr" value="1 : N (Order_ID)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;strokeColor=#60a5fa;strokeWidth=1.8;fontColor=#93c5fd;fontStyle=1;fontSize=11;labelBackgroundColor=#0f1417;" edge="1" source="ent_sales" target="ent_pqr" parent="1">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="595" y="810" />
-              <mxPoint x="1365" y="810" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-
-      </root>
-    </mxGraphModel>
-  </diagram>
-</mxfile>
+        <mxCell id="rel_prod_pqr" value="1 : N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2563eb;strokeWidth=1.8;fontColor=#1d4ed8;fontStyle=1;fontSize=11;labelBackgroundColor=#eef1f4;"
